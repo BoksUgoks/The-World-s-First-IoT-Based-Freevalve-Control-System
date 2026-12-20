@@ -29,5 +29,5 @@ return ContentService.createTextOutput("OK");
 4. Select Deploy and click New Deployment to execute everything.
 5. Watch the Google Sheet get slowly filled every time the serial monitor in Arduino IDE notes sent telemetry from the Web Dashboard.
 
-Edit: My YouTube video documenting the entire Freevalve odyssey can be found here - https://youtu.be/PLVWx-PP0wc?si=vvHf5GJ8piz-iyVK,
+Edit: My YouTube video documenting the entire Freevalve odyssey can be found here - https://youtu.be/QB85CLhVI90?si=MF7KmedrGyvskW8b,
 go check it out and subscribe to see more content like it.
